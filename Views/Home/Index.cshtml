@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "PKOTECH Cloud Hosting";
+}
+
+<div class="text-center mt-5">
+
+    <h1 class="display-4">
+        PKOTECH TECHNOLOGIES
+    </h1>
+
+    <h3>Cloud Hosting Services</h3>
+
+    <div class="alert alert-success mt-4">
+        ASP.NET Core Application Running Successfully!
+    </div>
+
+    <table class="table table-bordered mt-4">
+        <tr>
+            <th>Hosting Provider</th>
+            <td>PKOTECH Technologies</td>
+        </tr>
+        <tr>
+            <th>Application Framework</th>
+            <td>ASP.NET Core</td>
+        </tr>
+        <tr>
+            <th>Operating System</th>
+            <td>@System.Runtime.InteropServices.RuntimeInformation.OSDescription</td>
+        </tr>
+        <tr>
+            <th>Server Time (UTC)</th>
+            <td>@DateTime.UtcNow.ToString("dd/MM/yyyy HH:mm:ss")</td>
+        </tr>
+        <tr>
+            <th>Application Status</th>
+            <td class="text-success">ONLINE</td>
+        </tr>
+    </table>
+
+    <p>Powered by PKOTECH Cloud Infrastructure</p>
+
+</div>
